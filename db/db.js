@@ -1,12 +1,12 @@
 export default  {
 	precios: {
 		remunerativo: {
-			OI: 8219.54,
-			C: 8548.32,
-			CA: 8933.00,
-			E: 9379.65,
-			EA: 9848.63,
-			EB: 10390.30
+			OI: 8671.42,
+			C: 9018.28,
+			CA: 9424.10,
+			E: 9895.30,
+			EA: 10390.07,
+			EB: 10961.52
 		},
 		noRemunerativo: {
 			OI: 0,
